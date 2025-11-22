@@ -57,7 +57,7 @@ A complete multi-tenant SaaS Contract & Document Management platform built with 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/SplashContracts.git
+git clone https://github.com/ahmedsaadawi13/SplashContracts.git
 cd SplashContracts
 ```
 
@@ -487,7 +487,7 @@ This project is provided as-is for educational and commercial use.
 For issues and questions:
 
 - Create an issue on GitHub
-- Email: support@splashcontracts.com
+- Email: ahmed.sha3ban13@gmail.com
 
 ## Roadmap
 
@@ -517,7 +517,7 @@ Built with ❤️ for the contract management community.
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/yourusername/SplashContracts.git
+git clone https://github.com/ahmedsaadawi13/SplashContracts.git
 cd SplashContracts
 
 # 2. Create and import database
